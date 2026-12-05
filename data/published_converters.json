@@ -977,5 +977,16 @@
     "in_amps": 28.1,
     "brk_a": 40,
     "date": "2026-12-05"
+  },
+  {
+    "converter_name": "7.5 HP 3-Phase Air Compressor on 240V Single-Phase",
+    "slug": "75-hp-3-phase-air-compressor-on-240v-single-phase-vfd-rpc-calculator",
+    "title": "7.5 HP 3-Phase Air Compressor on 240V Single-Phase VFD Derating, Rotary Phase Converter & Wire Calculator (2026)",
+    "description": "Calculate exact single-to-3-phase VFD upsizing (15 HP / 40.7A), Rotary Phase Converter size (15 HP), 240V 1-phase breaker (70A / 4 AWG THHN Copper in Conduit), and 20Ω 1200W braking resistor for 7.5 HP 3-Phase Air Compressor on 240V Single-Phase.",
+    "m_hp": 7.5,
+    "vfd_hp": 15.0,
+    "in_amps": 40.7,
+    "brk_a": 70,
+    "date": "2026-12-05"
   }
 ]
