@@ -1109,5 +1109,16 @@
     "in_amps": 51.8,
     "brk_a": 70,
     "date": "2026-12-13"
+  },
+  {
+    "converter_name": "American Rotary Phase Converter Adx",
+    "slug": "american-rotary-phase-converter-adx-vfd-rpc-calculator",
+    "title": "American Rotary Phase Converter Adx VFD Derating, Rotary Phase Converter & Wire Calculator (2026)",
+    "description": "Calculate exact single-to-3-phase VFD upsizing (10 HP / 27.8A), Rotary Phase Converter size (10 HP), 240V 1-phase breaker (40A / 8 AWG THHN / 8/2 NM-B Copper), and 30Ω 800W braking resistor for American Rotary Phase Converter Adx.",
+    "m_hp": 5.0,
+    "vfd_hp": 10.0,
+    "in_amps": 27.8,
+    "brk_a": 40,
+    "date": "2026-12-20"
   }
 ]
